@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 7 — JavaScript Challenges</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 32px 18px 48px;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.5;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid #1e293b;
+      padding-bottom: 18px;
+      margin-bottom: 26px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin: 0 0 6px;
+      color: #f8fafc;
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: #94a3b8;
+    }
+
+    .student {
+      margin: 14px 0 0;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+
+    .note {
+      background: #1e293b;
+      border-left: 4px solid #38bdf8;
+      border-radius: 6px;
+      padding: 12px 16px;
+      font-size: 14px;
+      margin: 0 0 26px;
+    }
+
+    .note code {
+      background: #0f172a;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    h2 {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #94a3b8;
+      margin: 0 0 14px;
+      font-weight: 600;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 10px;
+    }
+
+    button {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 14px;
+      text-align: left;
+      color: #e2e8f0;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    button:hover {
+      background: #273449;
+      border-color: #38bdf8;
+    }
+
+    button:active {
+      transform: translateY(1px);
+    }
+
+    .num {
+      flex: 0 0 26px;
+      height: 26px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #38bdf8;
+      color: #0f172a;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .run-all {
+      margin-top: 24px;
+      justify-content: center;
+      background: #38bdf8;
+      border-color: #38bdf8;
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    .run-all:hover {
+      background: #7dd3fc;
+      border-color: #7dd3fc;
+    }
+
+    footer {
+      margin-top: 34px;
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Assignment 7 — JavaScript Challenges</h1>
+      <p class="subtitle">20 exercises: variables, loops, conditions &amp; patterns</p>
+    </header>
+
+    <h2>Questions</h2>
+
+    <div class="grid">
+      <button onclick="question1()"><span class="num">1</span> Personalized Greeting</button>
+      <button onclick="question2()"><span class="num">2</span> Currency Converter</button>
+      <button onclick="question3()"><span class="num">3</span> Even or Odd Checker</button>
+      <button onclick="question4()"><span class="num">4</span> Time of Day Greeting</button>
+      <button onclick="question5()"><span class="num">5</span> Average Score Calculator</button>
+      <button onclick="question6()"><span class="num">6</span> Simple Calculator</button>
+      <button onclick="question7()"><span class="num">7</span> Multiplication Table</button>
+      <button onclick="question8()"><span class="num">8</span> Even Numbers Printer</button>
+      <button onclick="question9()"><span class="num">9</span> Factorial Calculator</button>
+      <button onclick="question10()"><span class="num">10</span> Smallest Integer Finder</button>
+      <button onclick="question11()"><span class="num">11</span> Value Swapper</button>
+      <button onclick="question12()"><span class="num">12</span> Movie Access Checker</button>
+      <button onclick="question13()"><span class="num">13</span> Largest Number Finder</button>
+      <button onclick="question14()"><span class="num">14</span> Salary Calculator</button>
+      <button onclick="question15()"><span class="num">15</span> BMI Calculator</button>
+      <button onclick="question16()"><span class="num">16</span> Shopping Cart Total</button>
+      <button onclick="question17()"><span class="num">17</span> ATM Simulator</button>
+      <button onclick="question18()"><span class="num">18</span> FizzBuzz</button>
+      <button onclick="question19()"><span class="num">19</span> Star Pattern Printer</button>
+      <button onclick="question20()"><span class="num">20</span> Sum of Digits</button>
+    </div>
+
+    <button class="run-all" onclick="runAll()">Run all 20 questions</button>
+
+    <footer>Assignment 7 &middot; JavaScript Challenges &middot; 20 exercises</footer>
+  </div>
+
+  <!-- The JavaScript file is linked here -->
+  <script src="index.js"></script>
+</body>
+</html>
